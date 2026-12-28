@@ -1,0 +1,27 @@
+P  JOB   rs1010_module                                                          
+P  CODE  00                                                                     
+P  UNITS CUST 0                                                                 
+P  arrayDim   N                                                                 
+P  VER   IPC-D-356A                                                             
+P  IMAGE PRIMARY                                                                
+P  NNAMEM0000 unconnected-(SW1-Pad2)                                            
+P  NNAMEM0001 unconnected-(SW1-Pad5)                                            
+P  NNAMEM0002 unconnected-(SW1-Pad6)                                            
+P  NNAMEM0003 unconnected-(SW1-Pad7)                                            
+P  NNAMEM0004 unconnected-(SW1-Pad9)                                            
+317/BOOST_EN        J1    -2    D0295PA00X+028150Y-021339X0472Y0689R180 S0      
+317/BOOST_EN        SW1   -3    D0354PA00X+028140Y-024803X0906Y0551R000 S2      
+317/BOOST_EN        SW1   -4    D0354PA00X+028140Y-023819X0906Y0551R000 S2      
+317/GND             J1    -3    D0295PA00X+027362Y-021339X0472Y0689R180 S0      
+317/IR_REQ          J1    -5    D0295PA00X+025787Y-021339X0472Y0689R180 S0      
+317/IR_REQ          SW1   -10   D0354PA00X+026171Y-022835X0906Y0551R000 S2      
+317/VFUSED          J1    -1    D0295PA00X+028937Y-021339X0472Y0689R180 S0      
+317/VFUSED          SW1   -1    D0354PA00X+028140Y-026772X0906Y0551R000 S2      
+317/VREG            J1    -4    D0295PA00X+026575Y-021339X0472Y0689R180 S0      
+317/VREG            SW1   -8    D0354PA00X+026171Y-024803X0906Y0551R000 S2      
+317M0000            SW1   -2    D0354PA00X+028140Y-025787X0906Y0551R000 S2      
+317M0001            SW1   -5    D0354PA00X+028140Y-022835X0906Y0551R000 S2      
+317M0002            SW1   -6    D0354PA00X+026171Y-026772X0906Y0551R000 S2      
+317M0003            SW1   -7    D0354PA00X+026171Y-025787X0906Y0551R000 S2      
+317M0004            SW1   -9    D0354PA00X+026171Y-023819X0906Y0551R000 S2      
+999                                                                             

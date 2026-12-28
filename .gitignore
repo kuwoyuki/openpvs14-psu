@@ -1,0 +1,21 @@
+# Firmware build outputs
+firmware/main.elf
+firmware/main.bin
+firmware/main_ext.bin
+firmware/main.hex
+firmware/main.lst
+firmware/main.map
+*.o
+generated_*.ld
+
+# KiCad local/temp/backup files
+*.kicad_prl
+*-backups/
+~*.lck
+*.FCBak
+*.dsn
+*.round-tracks-config
+fp-info-cache
+
+# Tests
+tests/
